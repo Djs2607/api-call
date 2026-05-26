@@ -1,4 +1,4 @@
-Author: Justine Ferrer
+Author: Dan Justin C. Ferrer
 Project Title: Student API
 Description:
 This project is a simple Laravel CRUD API application that demonstrates how API requests work using routes and controllers. It includes API endpoints for retrieving, inserting, updating, and deleting student records from the database using Postman.
